@@ -1,0 +1,22 @@
+[
+    {
+        "name":"Web Development",
+        "count":2,
+        "icon":"https://cdn.iconscout.com/icon/free/png-512/free-html5-icon-svg-download-png-1175193.png?f=webp&w=512"
+    },
+    {
+        "name":"Data Structores and Algorithms",
+        "count":1,
+        "icon":"https://cdn.iconscout.com/icon/premium/png-512-thumb/data-structure-icon-svg-download-png-8872883.png?f=webp&w=512"
+    },
+    {
+        "name":"Artificial Intelligence",
+        "count":1,
+        "icon":"https://cdn.iconscout.com/icon/premium/png-512-thumb/artificial-intelligence-icon-svg-download-png-6985042.png?f=webp&w=512"
+    },
+    {
+        "name":"UI/UX Design",
+        "count":1,
+        "icon":"https://cdn.iconscout.com/icon/premium/png-512-thumb/ui-ux-design-icon-svg-download-png-12446305.png?f=webp&w=512"
+    }
+]

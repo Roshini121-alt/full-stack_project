@@ -1,0 +1,18 @@
+[
+    {
+        "name":"Test Instructor",
+        "email":"instructor@example.com",
+        "password":"password123",
+        "phoneNo":9876544332,
+        "address":"Mumbai,India",
+        "role":"instructor"
+    },
+    {
+        "name":"Test Student",
+        "email":"student@example.com",
+        "password":"password123",
+        "phoneNo":7606427942,
+        "address":"Hyderabad,India",
+        "role":"student"
+    }
+]
